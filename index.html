@@ -1,0 +1,19 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Gestión de Negocio</title>
+<style>
+:root{--bg:#f5f6f8;--c:#fff;--t:#1d2433;--m:#6b7385;--p:#0f766e;--b:#e2e5eb;--r:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#12151c;--c:#1b1f2a;--t:#e8eaf0;--m:#9aa2b5;--p:#2dd4bf;--b:#2b3142;--r:#f87171}}
+*{box-sizing:border-box}body{margin:0;font:15px system-ui,sans-serif;background:var(--bg);color:var(--t)}
+header{background:var(--c);border-bottom:1px solid var(--b);padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+h1{font-size:18px;margin:0}nav{display:flex;gap:4px;flex-wrap:wrap}
+button,select,input{font:inherit;padding:7px 10px;border:1px solid var(--b);border-radius:8px;background:var(--c);color:var(--t)}
+button{cursor:pointer}button.on,button.pri{background:var(--p);color:#fff;border-color:var(--p)}button.del{color:var(--r)}
+main{max-width:1000px;margin:16px auto;padding:0 12px}.card{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:14px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.kpi small{color:var(--m);display:block}.kpi b{font-size:20px}
+form{display:flex;flex-wrap:wrap;gap:8px;align-items:end}label{display:flex;flex-direction:column;font-size:12px;color:var(--m);gap:3px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:7px;border-bottom:1px solid var(--b);white-space:nowrap}th{font-size:12px;color:var(--m)}
+.low{color:var(--r);font-weight:600}.msg{padding:9px 12px;border-radius:8px;margin-bottom:12px;background:var(--p);color:#fff}.msg.err{background:var(--r)}h2{margin:0 0 10px;font-size:16px}
+</style></head><body>
+<header><h1>🛒 Gestión de Negocio</h1><nav id="nav"></nav></header>
+<main id="app"></main>
+<script type="module" src="src/app.js"></script></body></html>
